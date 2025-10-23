@@ -9,15 +9,15 @@ namespace User
 {
     public class Student : IEntity<int>
     {
-        public Student(NameValue name, DocumentValue document, DateTime birthDate)
+        public Student(FullName name, DocumentNumber document, DateTime birthDate)
         {
-            Name = name;
-            Document = document;
+            FullName = name;
+            DocumentNumber = document;
             BirthDate = birthDate;
         }
 
-        public NameValue? Name { get; set; } 
-        public DocumentValue? Document { get; set; }
+        public FullName? FullName { get; set; } 
+        public DocumentNumber? DocumentNumber { get; set; }
         public DateTime BirthDate { get; set; }
         public int Id => throw new NotImplementedException();
     }

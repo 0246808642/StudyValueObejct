@@ -13,3 +13,4 @@ C:\Users\Caique\OneDrive\Desktop\StudyValueObject\User\bin\Debug\net9.0\Shared.d
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\User\bin\Debug\net9.0\Shared.pdb
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\User\obj\Debug\net9.0\User.csproj.AssemblyReference.cache
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\User\obj\Debug\net9.0\User.csproj.Up2Date
+C:\Users\Caique\OneDrive\Desktop\StudyValueObject\User\obj\Debug\net9.0\User.sourcelink.json

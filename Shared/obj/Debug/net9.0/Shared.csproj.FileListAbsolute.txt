@@ -9,3 +9,4 @@ C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Shared\obj\Debug\net9.0\Shared
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Shared\obj\Debug\net9.0\refint\Shared.dll
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Shared\obj\Debug\net9.0\Shared.pdb
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Shared\obj\Debug\net9.0\ref\Shared.dll
+C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Shared\obj\Debug\net9.0\Shared.sourcelink.json

@@ -1,8 +1,6 @@
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\bin\Debug\net9.0\.msCoverageSourceRootsMapping_Tests
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\bin\Debug\net9.0\testhost.dll
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\bin\Debug\net9.0\testhost.exe
-C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\bin\Debug\net9.0\pt-BR\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.resources.dll
-C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\bin\Debug\net9.0\pt-BR\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.resources.dll
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\bin\Debug\net9.0\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\bin\Debug\net9.0\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\bin\Debug\net9.0\Microsoft.TestPlatform.AdapterUtilities.dll
@@ -173,3 +171,4 @@ C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\obj\Debug\net9.0\refint\
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\obj\Debug\net9.0\Tests.pdb
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\obj\Debug\net9.0\Tests.genruntimeconfig.cache
 C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\obj\Debug\net9.0\ref\Tests.dll
+C:\Users\Caique\OneDrive\Desktop\StudyValueObject\Tests\obj\Debug\net9.0\Tests.sourcelink.json

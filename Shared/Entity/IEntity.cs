@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 
 namespace Shared.ValueObject
 {
-    public interface IEntity<T> : IValueObejct
+    public interface IEntity<T> 
     {
         T Id { get;  }
     }

@@ -6,17 +6,17 @@ using System.Threading.Tasks;
 
 namespace Shared.ValueObject
 {
-    public record NameValue : IValueObejct
+    public record FullName : IValueObejct
     {
         public string FirstName { get; }
         public string LastName { get; }
-        private NameValue(string firtName, string lastName)
+        private FullName(string firtName, string lastName)
         {
             FirstName = firtName;
             LastName = lastName;
         }
 
-        public static NameValue Create(string firstName, string lastName)
+        public static FullName Create(string firstName, string lastName)
         {
             if (string.IsNullOrWhiteSpace(firstName))
                 throw new ArgumentException("First name cannot be null or empty.", nameof(firstName));
@@ -37,7 +37,7 @@ namespace Shared.ValueObject
             if (!Regex.IsMatch(lastName, onlyLetters))
                 throw new ArgumentException("Last name can only contain alphabetic characters.", nameof(lastName));
 
-            return new NameValue(firstName.Trim(), lastName.Trim());
+            return new FullName(firstName.Trim(), lastName.Trim());
         }
         public override string ToString()
         {
